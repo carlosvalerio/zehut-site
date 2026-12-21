@@ -11,8 +11,6 @@
 <style>
 :root{--verde:#24584b;--verde-escuro:#08241e;--verde-suave:#e8f0ed;--dourado:#c9a45c;--fundo:#fbfaf7;--branco:#fff;--texto:#17251f;--muted:#4d5f58;--borda:#cfddd7;--erro:#b42318;--ok:#137333;--raio:16px;--fonte:16px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--fundo);color:var(--texto);font-size:var(--fonte);line-height:1.65}
-body.contraste{--fundo:#fff;--texto:#000;--muted:#222;--verde:#003d2e;--verde-escuro:#000;--borda:#000;--dourado:#7a5200}
-body.sem-movimento *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 :focus-visible{outline:3px solid var(--dourado);outline-offset:3px;border-radius:6px}
 .skip{position:absolute;left:-9999px;top:8px;background:#fff;color:#000;padding:10px 14px;z-index:200;border-radius:8px}.skip:focus{left:8px}
 .wrap{max-width:1160px;margin:auto;padding:0 22px}h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif;line-height:1.12}
@@ -33,7 +31,7 @@ section{padding:78px 0}.centro{text-align:center;max-width:760px;margin:0 auto 4
 .grade-compacta{grid-template-columns:repeat(auto-fit,minmax(260px,420px));justify-content:center;gap:14px}.cartao-menor{padding:18px}.cartao-menor h3{font-size:22px;margin:0 0 6px}.cartao-menor p{font-size:14px;margin:0 0 12px}.cartao-menor .btn{padding:9px 15px;min-height:42px;font-size:14px}.banda{background:#fff;border-block:1px solid var(--borda)}.dois{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}.passo{border:1px solid var(--borda);border-radius:14px;padding:18px;margin-bottom:14px;background:var(--fundo)}
 .impacto{background:var(--verde);color:#fff}.impacto .titulo{color:#fff}.impacto .cartao{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.35);color:#fff}.impacto h3{color:#e8cf96}
 footer{background:var(--verde-escuro);color:#dce8e2;padding:44px 0}footer a{color:#e8cf96}.rodape{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
-.acess{position:fixed;right:16px;bottom:16px;z-index:80;background:#fff;border:1px solid var(--borda);border-radius:16px;padding:10px;box-shadow:0 12px 32px rgba(0,0,0,.18);display:flex;gap:8px}.acess button{border:1px solid var(--borda);background:#fff;border-radius:10px;padding:9px 11px;font:inherit;font-weight:800;cursor:pointer}
+
 .cookies{position:fixed;left:16px;right:16px;bottom:84px;z-index:90;max-width:760px;margin:auto;background:#fff;border:1px solid var(--borda);border-radius:18px;padding:20px;box-shadow:0 18px 44px rgba(0,0,0,.2);display:none}.cookies.mostrar{display:block}
 dialog{border:1px solid var(--borda);border-radius:20px;padding:0;max-width:820px;width:calc(100% - 28px);max-height:92vh;background:var(--fundo);color:var(--texto)}dialog::backdrop{background:rgba(8,36,30,.72)}
 .modal-top{background:var(--verde);color:#fff;padding:20px 24px;display:flex;justify-content:space-between;gap:16px;align-items:center}.modal-top h2{margin:0;font-size:32px}.fechar{background:transparent;color:#fff;border:1px solid #fff;border-radius:50%;width:42px;height:42px;font-size:24px;cursor:pointer}
@@ -41,8 +39,8 @@ dialog{border:1px solid var(--borda);border-radius:20px;padding:0;max-width:820p
 label{display:block;font-weight:800;margin:16px 0 7px}input,select,textarea{width:100%;padding:13px;border:1px solid #9db4aa;border-radius:10px;font:inherit;background:#fff;color:var(--texto)}
 .ajuda{font-size:14px;color:var(--muted)}.erro{color:var(--erro);font-weight:700}.sucesso{color:var(--ok);font-weight:800}.check{display:flex;gap:10px;align-items:flex-start;font-weight:600}.check input{width:auto;margin-top:5px}
 .modal-pe{display:flex;justify-content:space-between;gap:12px;padding:16px 24px;background:#fff;border-top:1px solid var(--borda)}.oculto{display:none!important}.resumo{background:#fff;border:1px solid var(--borda);border-radius:14px;padding:18px;white-space:pre-wrap}
-@media(max-width:860px){.hero-grid,.dois{grid-template-columns:1fr}nav{display:none;width:100%}nav.aberto{display:block}nav ul{flex-direction:column;gap:12px;padding:14px 0}.nav{flex-wrap:wrap}.menu-btn{display:block}.btn-nav{display:none}section{padding:56px 0}.acess{left:12px;right:12px;justify-content:center}}
-@media print{body>*{display:none!important}dialog{display:block!important;position:static;border:0;max-height:none;width:100%}dialog .modal-top,dialog .modal-pe,.acess,.cookies{display:none!important}.resumo{border:0}}
+@media(max-width:860px){.hero-grid,.dois{grid-template-columns:1fr}nav{display:none;width:100%}nav.aberto{display:block}nav ul{flex-direction:column;gap:12px;padding:14px 0}.nav{flex-wrap:wrap}.menu-btn{display:block}.btn-nav{display:none}section{padding:56px 0}}
+@media print{body>*{display:none!important}dialog{display:block!important;position:static;border:0;max-height:none;width:100%}dialog .modal-top,dialog .modal-pe,.cookies{display:none!important}.resumo{border:0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -114,10 +112,9 @@ label{display:block;font-weight:800;margin:16px 0 7px}input,select,textarea{widt
 </div></footer>
 
 
-
 <div class="cookies" id="cookies" role="dialog" aria-labelledby="cookiesTitulo" aria-describedby="cookiesTexto">
 <h2 id="cookiesTitulo" class="serif" style="margin-top:0">Sua privacidade</h2>
-<p id="cookiesTexto">Usamos armazenamento essencial para lembrar suas escolhas de acessibilidade e privacidade. Cookies de análise ou marketing são opcionais e só serão ativados com sua autorização.</p>
+<p id="cookiesTexto">Usamos armazenamento essencial para lembrar suas escolhas de privacidade. Cookies de análise ou marketing são opcionais e só serão ativados com sua autorização.</p>
 <label class="check"><input type="checkbox" id="cookieAnalise"> Permitir cookies de análise</label>
 <label class="check"><input type="checkbox" id="cookieMarketing"> Permitir cookies de marketing</label>
 <div class="acoes"><button class="btn btn-verde" id="salvarCookies">Salvar escolhas</button><button class="btn btn-claro" id="recusarCookies">Recusar opcionais</button></div>
@@ -166,7 +163,7 @@ label{display:block;font-weight:800;margin:16px 0 7px}input,select,textarea{widt
 <div class="modal-top"><h2 id="privTitulo">Política de Privacidade</h2><button class="fechar" data-fechar aria-label="Fechar">×</button></div>
 <div class="modal-corpo">
 <p><strong>Responsável:</strong> ZEHUT Instituto Empresarial. Antes da publicação comercial, inserir razão social, CNPJ, endereço e e-mail do encarregado/DPO.</p>
-<h3>Quais dados coletamos</h3><p>Nome, empresa, e-mail, WhatsApp opcional, porte da empresa e respostas do diagnóstico.</p>
+<h3>Quais dados coletamos</h3><p>Dados da empresa e do contato, estrutura, demanda, escopo e anotações do diagnóstico. CNPJ e telefone são opcionais nesta etapa; nomes de colaboradores devem ser informados somente quando necessários ao escopo.</p>
 <h3>Para quê</h3><p>Responder ao pedido, preparar conversa inicial e, somente com consentimento separado, enviar conteúdos.</p>
 <h3>Base legal</h3><p>Consentimento para contato/marketing e procedimentos preliminares relacionados a possível contrato, conforme a LGPD.</p>
 <h3>Compartilhamento</h3><p>Não vendemos dados. Compartilhamento somente com prestadores necessários, sob contrato e medidas de segurança.</p>
@@ -210,8 +207,8 @@ function valor(id){return $(id).value.trim()}
 function validarEtapa(){
  $("#diagErro").textContent="";
  if(etapa===1&&(!valor("#nome")||!valor("#empresa")))return erro("Preencha nome e empresa para continuar.");
- if(etapa===2&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(valor("#email")))return erro("Informe um e-mail válido.");
- if(etapa===4&&valor("#desafio").length<10)return erro("Conte o principal desafio em pelo menos 10 caracteres.");
+ if(etapa===1&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(valor("#email")))return erro("Informe um e-mail válido.");
+ if(etapa===3&&valor("#desafio").length<10)return erro("Conte o principal desafio em pelo menos 10 caracteres.");
  return true;
 }
 function erro(msg){$("#diagErro").textContent=msg;return false}
@@ -227,8 +224,8 @@ function atualizar(){
 }
 function nivel(n){return n<=4?"Atenção: identidade e alinhamento pedem prioridade.":n<=7?"Em desenvolvimento: há base, mas ruídos para corrigir.":"Maduro: clareza boa, foco em sustentar e evoluir."}
 function montarResumo(){
- const pontos=Number($("#lideranca").value)+Number($("#cultura").value)+Number($("#processos").value);
- $("#resumo").textContent=`Nome: ${valor("#nome")}\nEmpresa: ${valor("#empresa")}\nE-mail: ${valor("#email")}\nWhatsApp: ${valor("#telefone")||"não informado"}\nColaboradores: ${$("#porte").value}\nDesafio: ${valor("#desafio")}\n\nLeitura inicial: ${pontos}/9 — ${nivel(pontos)}`;
+ const linhas=[["Data",valor("#dataPreenchimento")],["Empresa",valor("#empresa")],["CNPJ",valor("#cnpj")],["Cidade/UF",valor("#cidadeUf")],["Segmento",valor("#segmento")],["Setor",valor("#setor")],["Contato",valor("#nome")],["Cargo do contato",valor("#cargoContato")],["E-mail",valor("#email")],["Telefone/WhatsApp",valor("#telefone")],["Porte estimado",valor("#porte")],["Total de colaboradores",valor("#totalColaboradores")],["Colaboradores em liderança",valor("#totalLideranca")],["Unidades",valor("#numeroUnidades")],["Departamentos",valor("#numeroDepartamentos")],["Número de cargos",valor("#numeroCargos")],["O que a empresa precisa",valor("#desafio")],["Resultados esperados",valor("#resultadosEsperados")],["Prazo desejado",valor("#prazoInicio")],["Investe em treinamento",valor("#investeTreinamento")],["Já fez DISC",valor("#jaFezDisc")],["Tem PGR/SST",valor("#temPgrSst")],["Colaboradores a mapear",valor("#colaboradoresMapear")],["Lideranças",valor("#lideresEmpresa")],["Cargos a mapear",valor("#cargosMapear")],["Feedbacks para líderes",valor("#feedbacksLideres")],["MPR (NR-1) colaboradores",valor("#mprColaboradores")],["Cargo com alta rotatividade",valor("#altaRotatividade")],["Anotações",valor("#anotacoes")]];
+ $("#resumo").textContent=linhas.filter(([,v])=>v).map(([k,v])=>`${k}: ${v}`).join("\n");
 }
 $("#voltar").onclick=()=>{if(etapa>1){etapa--;atualizar()}};
 $("#avancar").onclick=()=>{
@@ -245,6 +242,8 @@ $("#avancar").onclick=()=>{
  location.href=`mailto:${EMAIL_DESTINO}?subject=${encodeURIComponent("Diagnóstico ZEHUT — "+valor("#empresa"))}&body=${encodeURIComponent(corpo)}`;
 };
 
+$("#dataPreenchimento").value=new Date().toISOString().slice(0,10);
+$("#logoEmpresa").addEventListener("change",e=>{const f=e.target.files[0];const img=$("#logoPreview");if(!f){img.style.display="none";return}img.src=URL.createObjectURL(f);img.style.display="block"});
 $("#baixarPdf").onclick=()=>{montarResumo();window.print()};
 </script>
 </body>

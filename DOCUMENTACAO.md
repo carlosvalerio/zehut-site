@@ -23,7 +23,6 @@ O site apresenta o Instituto, sua essência, metodologia, impacto, privacidade/c
 5. Impacto
 6. LGPD e segurança, com blocos compactos de Privacidade e Cookies
 7. Rodapé
-8. Barra de acessibilidade
 9. Aviso e gerenciamento de cookies
 10. Janela de diagnóstico em cinco etapas
 11. Janela da política de privacidade
@@ -77,7 +76,7 @@ Importante: o site não envia o formulário sozinho e não grava as respostas em
 - Janelas com fechamento por botão, clique fora e tecla Esc do navegador
 - Layout responsivo para celular
 
-As preferências de acessibilidade e cookies ficam no `localStorage` do navegador. Não são enviadas ao servidor pelo arquivo atual.
+As preferências de cookies ficam no `localStorage` do navegador. Não são enviadas ao servidor pelo arquivo atual.
 
 ## 4. LGPD — como está tratado
 
@@ -169,7 +168,7 @@ Manter contraste suficiente entre texto e fundo.
 3. Instalar servidor web e certificado HTTPS
 4. Enviar `zehut-melhorado.html` como página inicial
 5. Ativar cabeçalhos de segurança e compressão
-6. Testar celular, menu, diagnóstico, cookies, acessibilidade e e-mail
+6. Testar celular, menu, diagnóstico, cookies e e-mail
 7. Testar com e-mail real de destino
 8. Só divulgar depois da aprovação de Carlos
 
@@ -226,3 +225,15 @@ Campos atuais: nome, empresa, e-mail, WhatsApp opcional, número de colaboradore
 Conclusão: o formulário não pede dados pessoais sensíveis na definição da LGPD, como origem racial/étnica, religião, opinião política, saúde, vida sexual, dado genético ou biométrico. Nome, e-mail e telefone são dados pessoais comuns e ainda exigem proteção.
 
 Risco residual: o campo livre “principal desafio” pode receber, por iniciativa do visitante, informação sensível ou de terceiros. Por isso o site orienta a não enviar senhas, documentos, dados bancários ou informações sensíveis, e a equipe deve apagar/anonimizar trechos desnecessários ao receber.
+
+## 12. Novos campos do diagnóstico — 21/12/2026
+
+A partir do arquivo `novoscampos.txt` enviado por Carlos, o diagnóstico passou a seguir cinco blocos:
+
+1. Empresa e contato: data, empresa, CNPJ opcional, cidade/UF, segmento, setor, contato, cargo, e-mail, telefone/WhatsApp opcional e logo PNG/JPG com pré-visualização local.
+2. Estrutura: porte estimado com referência SEBRAE/IBGE, total de colaboradores, lideranças, unidades, departamentos e cargos.
+3. Demanda e contexto: necessidade, resultados esperados, prazo, investimento em treinamento, DISC, PGR/SST e glossário.
+4. Escopo: colaboradores a mapear, lideranças, cargos a mapear, feedbacks para líderes, MPR (NR-1) e cargo com alta rotatividade.
+5. Anotações, resumo, consentimento, marketing opcional, PDF e preparação de e-mail.
+
+Cuidados LGPD aplicados: CNPJ e telefone opcionais nesta etapa; orientação para informar nomes de colaboradores somente quando necessários ao escopo e não incluir dados sensíveis; logo apenas pré-visualizada no aparelho, sem envio automático; nenhum dado gravado em banco no site.
