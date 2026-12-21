@@ -192,13 +192,6 @@ const menuBtn=$("#menuBtn"), menu=$("#menu");
 menuBtn.addEventListener("click",()=>{const aberto=menu.classList.toggle("aberto");menuBtn.setAttribute("aria-expanded",aberto)});
 menu.addEventListener("click",e=>{if(e.target.tagName==="A"){menu.classList.remove("aberto");menuBtn.setAttribute("aria-expanded","false")}});
 
-/* Acessibilidade com memória local */
-let fonte=Number(localStorage.getItem("zehut_fonte")||16);
-function aplicarFonte(){fonte=Math.min(22,Math.max(14,fonte));document.documentElement.style.setProperty("--fonte",fonte+"px");localStorage.setItem("zehut_fonte",fonte)}
-$("#fonteMais").onclick=()=>{fonte+=1;aplicarFonte()};$("#fonteMenos").onclick=()=>{fonte-=1;aplicarFonte()};aplicarFonte();
-function alternar(classe,id,chave){const b=$(id);const ativo=localStorage.getItem(chave)==="1";document.body.classList.toggle(classe,ativo);b.setAttribute("aria-pressed",ativo);
-b.onclick=()=>{const novo=!document.body.classList.contains(classe);document.body.classList.toggle(classe,novo);b.setAttribute("aria-pressed",novo);localStorage.setItem(chave,novo?"1":"0")}}
-alternar("contraste","#contraste","zehut_contraste");alternar("sem-movimento","#movimento","zehut_movimento");
 
 /* Cookies: nada opcional sem escolha */
 const cookies=$("#cookies");
